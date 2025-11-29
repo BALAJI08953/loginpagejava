@@ -6,11 +6,11 @@ public class IDandPasswords {
 
     public IDandPasswords() {
         // Add some sample users
-        loginInfo.put("Balaji", "balaji@023");
-        loginInfo.put("Mehraj", "mehraj@062");
-        loginInfo.put("chiranth", "chiranth@034");
-        loginInfo.put("Agmr", "Agmr@2025");
-        loginInfo.put("classA", "classA@java");
+        loginInfo.put("demo1", "demo1");
+        loginInfo.put("demo2", "demo2");
+        loginInfo.put("demo3", "demo3");
+        loginInfo.put("demo4", "demo4");
+        loginInfo.put("demo5", "demo5");
 
     
     }
